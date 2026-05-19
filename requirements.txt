@@ -1,0 +1,27 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+
+# NLP
+nltk>=3.9
+datasets>=2.20
+transformers>=4.43
+torch>=2.3
+sentencepiece>=0.2.0
+
+# API
+flask>=3.0
+flask-cors>=4.0
+gunicorn>=22.0
+
+# Notebooks
+jupyterlab>=4.2
+ipywidgets>=8.1
+
+# Tracking / quality
+mlflow>=2.14
+pytest>=8.2
